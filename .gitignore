@@ -1,0 +1,15 @@
+# Cache files
+nifty50_options_cache.csv
+nifty50_options_cache_meta.json
+kite_access_token_cache.json
+
+# Output files
+*.png
+
+# Environment variables
+.env
+
+data/
+__pycache__
+cache
+testing/
