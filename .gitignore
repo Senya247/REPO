@@ -5,6 +5,7 @@ kite_access_token_cache.json
 
 # Output files
 *.png
+!docs/*.png
 
 # Environment variables
 .env
